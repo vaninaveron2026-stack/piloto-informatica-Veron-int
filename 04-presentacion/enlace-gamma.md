@@ -1,6 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
+[[presentacion](https://gamma.app/docs/Seguridad-e-higiene-en-planta-de-elaboracion-5s9ydeg667hii0n)]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
